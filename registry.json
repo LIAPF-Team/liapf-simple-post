@@ -1,0 +1,13 @@
+{
+  "name": "liapf-simple-post",
+  "description": "",
+  "tag": "liapf-simple-post",
+  "files": ["liapf-simple-post.js", "liapf-simple-post.css"],
+  "channels": [],
+  "dependencies": [
+    "github.com/LIAPF-Team/liapf-user-bubble",
+    "github.com/LIAPF-Team/liapf-text-area",
+    "github.com/LIAPF-Team/liapf-icons",
+    "github.com/LIAPF-Team/liapf-simple-button"
+  ]
+}

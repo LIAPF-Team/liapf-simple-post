@@ -1,0 +1,122 @@
+:host {
+  --pulse-color: var(--green-color, rgb(105, 199, 118));
+}
+
+.user-bubble-molecule {
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: inline-block;
+  position: relative;
+  border: 3px solid;
+}
+
+.user-bubble-molecule > liapf-badge {
+  position: absolute;
+  top: -8px;
+  left: 14px;
+}
+
+.user-bubble-molecule > liapf-simple-button {
+  position: absolute;
+  bottom: -8px;
+  right: 0;
+}
+
+liapf-icons {
+  padding-top: 6px;
+}
+
+.square {
+  border-radius: 10px;
+}
+
+.status {
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: var(--black-color, rgb(15, 15, 15));
+  border-radius: 50%;
+  position: absolute;
+  bottom: -4px;
+  display: flex;
+}
+
+.status > div {
+  transform: scale(1);
+  animation: pulse 2s infinite;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.online {
+  --pulse-color: var(--green-color, rgb(105, 199, 118));
+  background-color: var(--green-color, rgb(105, 199, 118));
+}
+
+.offline {
+  --pulse-color: var(--color-text, rgb(255, 255, 255));
+  background-color: var(--color-text, rgb(255, 255, 255));
+}
+
+.away {
+  --pulse-color: var(--warning-color, rgb(255, 204, 0));
+  background-color: var(--warning-color, rgb(255, 204, 0));
+}
+
+.busy {
+  --pulse-color: var(--secondary-color, rgb(255, 111, 145));
+  background-color: var(--secondary-color, rgb(255, 111, 145));
+}
+
+.square > liapf-badge {
+  top: -17px;
+}
+
+.square > liapf-simple-button {
+  bottom: -17px;
+  right: -12px;
+}
+
+.square > .status {
+  bottom: -14px;
+  left: -13px;
+}
+
+.add-action {
+  border: 0 dashed;
+  padding: 0;
+}
+
+.add-action-button {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: var(--black-color-trasparent, rgba(0, 0, 0, 0.6));
+  border-radius: 50%;
+  border: 5px dashed;
+  margin-left: -5px;
+  margin-top: -5px;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 var(--pulse-color);
+    }
+
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 10px rgba(0, 0, 0, 0);
+    }
+
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+    }
+}
+

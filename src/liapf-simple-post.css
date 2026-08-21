@@ -1,0 +1,21 @@
+:host {
+  display: block;
+}
+
+.profile {
+  display: flex;
+  gap: 1rem;
+}
+
+.profile > span {
+  margin: auto 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.actions > liapf-simple-button {
+  transform: scale(0.7);
+}
